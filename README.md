@@ -1,4 +1,6 @@
 # Kanto Labs MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kanto-labs-kanto-labs-mcp-b4a15e84/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kanto-labs-kanto-labs-mcp-b4a15e84)
+
 
 <!-- tools:start -->
 An [MCP](https://modelcontextprotocol.io) server that gives AI assistants (Claude, Cursor, VS Code Copilot and any other MCP client) 8 video and image tools, backed by Kanto Labs' actors on the [Apify Store](https://apify.com/kantolabs):
